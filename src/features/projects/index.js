@@ -26,7 +26,7 @@ export function ProjectList({ kind }) {
               <span className="block font-heading text-lg font-bold capitalize text-ink">{name}</span>
             </>
           );
-          return <li key={slug}>{p ? <Link href={`/portfolio/${slug}/`}>{card}</Link> : card}</li>;
+          return <li key={slug} className="transition-shadow touch:shadow-xl">{p ? <Link href={`/portfolio/${slug}/`}>{card}</Link> : card}</li>;
         })}
       </ul>
     </main>

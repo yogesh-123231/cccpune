@@ -25,7 +25,7 @@ export function BlogList() {
       <aside>
         <h2 className="mb-4 text-lg">Product categories</h2>
         <ul className="space-y-3 text-sm">
-          {categories.map((c) => <li key={c.href}><Link href={c.href} className="hover:text-primary">› {c.label}</Link></li>)}
+          {categories.map((c) => <li key={c.href}><Link href={c.href} className="hover:text-primary touch:text-primary">› {c.label}</Link></li>)}
         </ul>
       </aside>
       </div>

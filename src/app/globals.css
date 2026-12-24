@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant touch (&[data-touch-hover]);
+
 @theme {
   --color-primary: #072684;
   --color-teal: #058283;
@@ -43,17 +45,24 @@ details[name="faq"][open] summary::before { content: "−"; }
 
 /* Motion taken from the captured theme CSS */
 :is(a, button) > .absolute.-skew-x-20 { transition: transform .25s cubic-bezier(.645,.045,.355,1); }
-:is(a, button):is(:hover, :focus-visible) > .absolute.-skew-x-20 { transform: skewX(18deg); }
-:is(a, button):is(:hover, :focus-visible) > .absolute.-skew-x-20 + .relative { display: inline-block; animation: label-out .2s forwards, label-in .2s .2s forwards; }
+:is(a, button):is(:hover, [data-touch-hover], :focus-visible) > .absolute.-skew-x-20 { transform: skewX(18deg); }
+:is(a, button):is(:hover, [data-touch-hover], :focus-visible) > .absolute.-skew-x-20 + .relative { display: inline-block; animation: label-out .2s forwards, label-in .2s .2s forwards; }
 @keyframes label-out { to { transform: translate3d(0,-14px,0) scale3d(1,2,1); opacity: 0; } }
 @keyframes label-in { from { transform: translate3d(0,14px,0) scale3d(1,2,1); opacity: 0; } to { transform: none; opacity: 1; } }
 
 .product-card { transition: box-shadow .3s; }
-.product-card:hover { box-shadow: 0 10px 27px rgba(54,54,54,.12); }
-.product-card h3:hover { color: #072684; }
+.product-card:is(:hover, [data-touch-hover]) { box-shadow: 0 10px 27px rgba(54,54,54,.12); }
+.product-card h3:is(:hover, [data-touch-hover]) { color: #072684; }
 @media (hover: hover) {
   .product-card .card-actions > * { opacity: 0; transform: translateX(-10px); transition: .3s cubic-bezier(.24,.74,.58,1); }
-  .product-card:is(:hover, :focus-within) .card-actions > * { opacity: 1; transform: none; }
+  .product-card:is(:hover, [data-touch-hover], :focus-within) .card-actions > * { opacity: 1; transform: none; }
+}
+
+@media (hover: none) and (prefers-reduced-motion: no-preference) {
+  .product-card[data-touch-hover] .card-actions > * {
+    animation: action-in .3s cubic-bezier(.24,.74,.58,1);
+  }
+  @keyframes action-in { from { opacity: .4; transform: translateX(-10px); } }
 }
 
 @supports (animation-timeline: view()) {

@@ -20,7 +20,7 @@ export default function Page() {
           {[["Brands", brandLinks.map((b) => [b.slug.replaceAll("-", " "), b.href])], ["Product categories", categories.map((c) => [c.label, c.href])]].map(([title, links]) => (
             <section key={title}>
               <h2 className="mb-4 text-lg">{title}</h2>
-              <ul className="space-y-3">{links.map(([label, href]) => <li key={href}><Link href={href} className="hover:text-primary">{label}</Link></li>)}</ul>
+              <ul className="space-y-3">{links.map(([label, href]) => <li key={href}><Link href={href} className="hover:text-primary touch:text-primary">{label}</Link></li>)}</ul>
             </section>
           ))}
         </aside>

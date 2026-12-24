@@ -33,7 +33,7 @@ export function AboutPage({ reasons, counters }) {
       <WhyChoose items={reasons} />
       <Counters items={counters} />
       <section className="bg-soft py-24 lg:py-28">
-        <div className={`${wrap} grid gap-6 md:grid-cols-3`}>
+        <div className={`${wrap} grid gap-6 max-md:gap-20 md:grid-cols-3`}>
           {values.map(([title, text]) => (
             <div key={title} className="bg-white px-8 py-10 text-center">
               <span className="mx-auto block size-20 rounded-full bg-primary" />
@@ -64,8 +64,8 @@ function AwardCards() {
   return (
     <ul className={`${wrap} grid gap-4 pb-20 md:grid-cols-3`}>
       {data.awards.map((a, i) => (
-        <li key={i} className="flex flex-col items-center justify-between gap-10 p-3 shadow-[0_0_8px_rgba(0,0,0,0.25)]">
-          <Picture src={a.photo} alt="Certificate of appreciation" className="h-[240px] w-full" />
+        <li key={i} className="flex flex-col items-center justify-between gap-10 p-3 transition-shadow touch:shadow-xl shadow-[0_0_8px_rgba(0,0,0,0.25)]">
+          <Picture src={a.photo} alt="Certificate of appreciation" className="h-[240px] w-full max-md:h-[360px]" />
           <Picture src={a.logo} alt="" className="h-20 w-40" />
         </li>
       ))}
@@ -90,7 +90,7 @@ export function DirectorPage({ contactForm }) {
       <div className={`${wrap} py-16`}>
         <h1 className="text-center text-[38px]">Pradeep Kulkarni</h1>
         <p className="mt-2 text-center">Founder &amp; CEO</p>
-        <div className="mt-12 grid gap-10 md:grid-cols-2">
+        <div className="mt-12 grid gap-10 max-md:mt-10 max-md:gap-20 md:grid-cols-2">
           <Picture src={photo} alt="Pradeep Kulkarni" className="w-full self-start" />
           <div>
             {sections.map(([title, paragraphs]) => (
@@ -101,8 +101,8 @@ export function DirectorPage({ contactForm }) {
             ))}
           </div>
         </div>
-        <p aria-hidden="true" className="mt-16 bg-gradient-to-b from-black/20 to-transparent bg-clip-text text-center font-heading text-[56px] font-bold leading-tight text-transparent lg:text-[130px]">Contact info</p>
-        <div className="mt-10 grid gap-10 lg:grid-cols-[300px_1fr]">
+        <p aria-hidden="true" className="mt-16 max-md:mt-28 bg-gradient-to-b from-black/20 to-transparent bg-clip-text text-center font-heading text-[56px] font-bold leading-tight text-transparent lg:text-[130px]">Contact info</p>
+        <div className="mt-10 grid gap-10 max-md:gap-20 md:grid-cols-[220px_1fr] lg:grid-cols-[300px_1fr]">
           <div>
             <h3 className="mb-4 text-2xl">Pradeep’s details:</h3>
             <a href={`mailto:${email}`}>{email}</a>
@@ -121,6 +121,8 @@ export function CompanyPage() {
       <div className={`${wrap} py-16`}>
         {data.company.map(([tag, text], i) => tag === "h"
           ? <h2 key={i} className="mt-8 mb-4 text-[28px]">{text}</h2>
+          : text.includes("•")
+          ? <ul key={i} className="mb-4 list-disc space-y-2 pl-5">{text.split("•").map((t) => t.trim()).filter(Boolean).map((t) => <li key={t}>{t}</li>)}</ul>
           : <p key={i} className="mb-3">{text}</p>)}
       </div>
     </main>

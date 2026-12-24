@@ -26,7 +26,7 @@ export default function Counters({ items }) {
   return (
     <section ref={ref} className="mx-auto max-w-content px-4 pb-20 pt-10 text-center lg:pb-[160px]">
       <h3 className="text-[22px]">We are happy for our achievement</h3>
-      <dl className="mt-12 grid gap-10 grid-cols-2 lg:grid-cols-4">
+      <dl className="mt-12 grid gap-10 grid-cols-2 max-md:grid-cols-1 max-md:gap-12 lg:grid-cols-4">
         {items.map((c) => (
           <div key={c.label} className="flex flex-col-reverse gap-3">
             <dt>{c.label}</dt>

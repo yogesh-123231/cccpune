@@ -19,7 +19,7 @@ export function WishlistButton({ slug }) {
 export default function CardActions({ product, home }) {
   const dialog = useRef(null);
   return (
-    <div className={home ? "card-actions absolute right-5 top-5 flex flex-col gap-2 [&>button]:size-10 [&>button]:border-0 [&>button]:bg-primary/45 [&>button]:text-white [&>button:hover]:bg-primary [&>button[aria-pressed=true]]:bg-primary" : "card-actions mt-4 flex items-center justify-center gap-2"}>
+    <div className={home ? "card-actions absolute right-5 top-5 flex flex-col gap-2 [&>button]:size-10 [&>button]:border-0 [&>button]:bg-primary/45 [&>button]:text-white [&>button:hover]:bg-primary [&>button[data-touch-hover]]:bg-primary [&>button[aria-pressed=true]]:bg-primary" : "card-actions mt-4 flex items-center justify-center gap-2"}>
       <AddToCart icon={home} slug={product.slug} />
       <WishlistButton slug={product.slug} />
       <button type="button" aria-label="Quick view" onClick={() => dialog.current.showModal()} className="grid size-9 place-items-center rounded-full border border-black/10 text-ink"><FiEye /></button>

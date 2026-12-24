@@ -8,7 +8,7 @@ export default function Socials({ className = "" }) {
     <ul className={`flex gap-5 ${className}`}>
       {site.socials.map(({ label, href }) => {
         const Icon = icons[label];
-        return <li key={label}><a href={href} aria-label={label}><Icon /></a></li>;
+        return <li key={label}><a className="transition-colors touch:text-secondary" href={href} aria-label={label}><Icon /></a></li>;
       })}
     </ul>
   );

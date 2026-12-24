@@ -4,6 +4,7 @@ import Nav from "@/shared/components/layout/Nav";
 import FooterReveal from "@/shared/components/layout/FooterReveal";
 import Footer from "@/shared/components/layout/Footer";
 import FooterSwitch from "@/shared/components/layout/FooterSwitch";
+import TouchHover from "@/shared/components/layout/TouchHover";
 import Cursor from "@/shared/components/layout/Cursor";
 import { site } from "@/shared/config/site";
 import "./globals.css";
@@ -37,7 +38,11 @@ const roboto = localFont({
   variable: "--ff-roboto",
 });
 
-export const metadata = { title: site.name, description: `${site.name}: distributors and dealers of construction chemicals in Pune.` };
+export const metadata = {
+  title: site.name,
+  description: `${site.name}: distributors and dealers of construction chemicals in Pune.`,
+  icons: { icon: "/images/logo-mark.png" },
+};
 
 export default function RootLayout({ children }) {
   return (
@@ -52,6 +57,7 @@ export default function RootLayout({ children }) {
           </div>
           <FooterReveal><FooterSwitch><Footer /></FooterSwitch></FooterReveal>
         <Cursor />
+        <TouchHover />
         </div>
       </body>
     </html>

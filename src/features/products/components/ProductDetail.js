@@ -29,7 +29,7 @@ export default function ProductDetail({ product, categories, brands, related }) 
   return (
     <main className="mx-auto max-w-content px-4 py-14 xl:px-0">
       <h1 className="mb-12 text-center text-[32px] leading-tight lg:text-[48px]">{product.title}</h1>
-      <div className="grid items-start gap-10 lg:grid-cols-[670px_1fr]">
+      <div className="grid items-start gap-10 md:grid-cols-2 md:gap-6 lg:grid-cols-[670px_1fr] lg:gap-10">
         <ZoomImage name={product.title} brand={product.brands[0]} src={product.image?.src} alt={product.title} className="aspect-square w-full p-6 shadow-[0_5px_30px_rgba(0,0,0,0.07)]" />
         <div>
           <div className="rich" dangerouslySetInnerHTML={{ __html: product.excerpt }} />
@@ -49,7 +49,7 @@ export default function ProductDetail({ product, categories, brands, related }) 
       {related.length > 0 && (
         <section className="mt-8">
           <h2 className="mb-8 text-[22px]">Related products</h2>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">{related.map((p) => <ProductCard key={p.slug} product={p} />)}</div>
+          <div className="grid gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">{related.map((p) => <ProductCard key={p.slug} product={p} />)}</div>
         </section>
       )}
     </main>

@@ -253,3 +253,52 @@ Status values: To do, Partial (say what is left), Done (say if visually unchecke
 
 **Checkpoint 22**
 - Partners and clients now share the manual snap carousel. The standard desktop footer reserves 91px for navigation and a 30px white gap, with normal flow below 1200px. The logged hydration issue reproduced only with extra browser-injected body attributes.
+
+**Task 23 (approved; A and B done, C partly done, D waiting for a screenshot)**
+
+A. Menus close after a click (`shared/components/layout/Nav.js`)
+- Products mega menu and About Us dropdown (and My Account if it has items) close as soon as a link is chosen, including when the link is the current page.
+- Cause: they open with CSS `group-hover` and `group-focus-within`; after a click the pointer is still over the item and the link keeps focus.
+- They must reopen on the next hover or keyboard focus. Escape should close them. The mobile menu already closes on click.
+
+B. Footer (`Footer.js`, `FooterReveal.js`)
+- Remove the side margins: the footer is full width again.
+- Assumption: the small white gap above it stays (owner to confirm).
+- Remove the heart icon. New wording "Made with by" reads badly, so use "Made by Coinage.in" (owner to confirm). The wishlist heart on product cards stays.
+- Recheck the reveal effect after the change.
+
+C. Mobile (390) and tablet (768)
+- Compare each page type with the capture screenshots and fix layout, spacing and type differences.
+- Measured so far (page height, original / ours at 390): home 12497/11756, about 10691/8217, products 16542/10590, product 5582/5051, contact 3698/2911, director 4338/3779. Height alone does not prove an error.
+- Seen: counters are 2x2 on home; the original stacks them in one column.
+- Order: global header, menu and footer; home; about; director; contact; product detail; listings; the rest.
+
+D. Large desktop (above 1440)
+- No capture exists above 1440. At 1920 and 2560 there is no horizontal overflow; the first screen at 1920 keeps the 1170px content width.
+- Owner to send a screenshot and screen size showing what looks wrong.
+
+Rules
+- Owner-requested changes (tasks 21-22) override the capture: home products, header icons, steps, testimonials, manual logo rows, marquee, map margins. Do not revert them.
+- The laptop layout is approved: do not change it apart from A and B.
+- Products list and other old-theme pages: the capture shows the old design, so keep the new design and make it responsive.
+- Check at 360, 390, 768, 1024, 1440, 1920; checkpoint (context + zip) after each page group.
+
+**Task 23 result**
+- A done: dropdowns close on link click and Escape, reopen on next hover (checked for Products and About Us at 1512).
+- B done: footer full width, small top gap kept, heart removed ("Made by Coinage.in"). Reveal active at 1512x790.
+- C done for: home counters stacked on mobile; product tabs stacked below 640; spacing on contact, director, about; two-column footer, product detail, contact and director info at 768.
+- Checked: 21 routes at 360, 390, 768, 1024, 1440, 1920 with no horizontal overflow, script errors or HTTP errors.
+- C left: not compared screen by screen at 390/768: products list, category, brand, find-your-product, company, clients, awards, projects, blog, FAQs, careers, events, cart, account, legal. About award cards are shorter than the capture. Mobile menu styling not compared.
+- D: waiting for the owner's screenshot and screen size.
+
+**Task 23, second pass (phone)**
+- New `shared/components/layout/MobileMenu.js`: folding submenus, search, cart, Contact now; closes on link tap. Not copied from the capture (no open-menu screenshot).
+- Phone footer: centred socials, links in two columns. Company bullets are a list. Find-your-product heading spacing.
+- Reviewed at 390 (top of each page): listings, brand, category, find-your-product, company, clients, awards, projects, blog, FAQs, careers, events, cart, account. No horizontal overflow or script errors on 18 routes at 360, 390, 768, 1440.
+- Open: not tested on a real phone; listings stay one card per row; missing images show placeholders; FAQs/careers keep the "Asri" demo footer (owner); D waits for the owner's desktop screenshot.
+
+
+**Mobile update (24 Dec 2026)**
+- Full logo and 72px sticky header below the local xl breakpoint (1200px). Both hero slides show the full copy below 768px. Help phone stays together.
+- TouchHover adds temporary touch feedback outside navigation. Social icons and project/award cards have touch-only highlights. The logo mark is now the favicon.
+- Production build passed. Chrome checked both slides at 360, 390, 430, 768 and 1440, plus emulated touch hover, menu taps, logo carousel swipe, counters and FAQ fade-up styling. Physical phones remain untested.

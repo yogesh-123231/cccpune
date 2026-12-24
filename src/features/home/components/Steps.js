@@ -23,7 +23,7 @@ export default function Steps() {
           <div className="relative mt-5 min-h-[150px] grow bg-soft p-6 pb-12">
             <p>{text}</p>
             <Link href="/contact-us/" className="absolute bottom-2 right-5 flex items-center gap-5 p-2 text-primary">
-              <span className="opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 [@media(hover:none)]:opacity-100">More</span>
+              <span className="opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 group-touch:opacity-100 [@media(hover:none)]:opacity-60 motion-safe:[@media(hover:none)]:transition-opacity">More</span>
               <span aria-hidden="true" className="border-y-[7px] border-l-[12px] border-y-transparent" />
             </Link>
           </div>

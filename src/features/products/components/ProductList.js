@@ -9,7 +9,7 @@ function Box({ title, links }) {
     <section className="bg-soft p-6">
       <h2 className="mb-3 text-lg">{title}</h2>
       <ul className="space-y-2 text-sm">
-        {links.map(([label, href]) => <li key={href}><Link href={href} className="hover:text-primary">{label}</Link></li>)}
+        {links.map(([label, href]) => <li key={href}><Link href={href} className="hover:text-primary touch:text-primary">{label}</Link></li>)}
       </ul>
     </section>
   );
