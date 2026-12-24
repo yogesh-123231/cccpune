@@ -1,0 +1,106 @@
+{
+ "partners": [
+  {
+   "name": "STP-Limited-1",
+   "src": "/images/partners/STP-Limited-1.png"
+  },
+  {
+   "name": "headway",
+   "src": "/images/partners/headway.png"
+  },
+  {
+   "name": "MYK-Arment",
+   "src": "/images/partners/MYK-Arment.png"
+  },
+  {
+   "name": "ascolite",
+   "src": "/images/partners/ascolite.png"
+  },
+  {
+   "name": "Choksey-300x300-2",
+   "src": "/images/partners/Choksey-300x300-2.png"
+  },
+  {
+   "name": "fosroc-1-1-1",
+   "src": "/images/partners/fosroc-1-1-1.png"
+  },
+  {
+   "name": "mykl",
+   "src": "/images/partners/mykl.png"
+  },
+  {
+   "name": "x-calibur_logo",
+   "src": "/images/partners/x-calibur_logo.png"
+  },
+  {
+   "name": "logo-normet-300x93-1",
+   "src": "/images/partners/logo-normet-300x93-1.png"
+  },
+  {
+   "name": "sunanda",
+   "src": "/images/partners/sunanda.png"
+  }
+ ],
+ "clients": [
+  {
+   "name": "bilmora",
+   "src": "/images/clients/bilmora.jpg"
+  },
+  {
+   "name": "DSK",
+   "src": "/images/clients/DSK.jpg"
+  },
+  {
+   "name": "stiener",
+   "src": "/images/clients/stiener.jpg"
+  },
+  {
+   "name": "taat",
+   "src": "/images/clients/taat.jpg"
+  },
+  {
+   "name": "Vascon",
+   "src": "/images/clients/Vascon.jpg"
+  },
+  {
+   "name": "devi",
+   "src": "/images/clients/devi.jpg"
+  },
+  {
+   "name": "bu-bhandari",
+   "src": "/images/clients/bu-bhandari.jpg"
+  },
+  {
+   "name": "rohan",
+   "src": "/images/clients/rohan.jpg"
+  },
+  {
+   "name": "ratanrup",
+   "src": "/images/clients/ratanrup.jpg"
+  },
+  {
+   "name": "raja",
+   "src": "/images/clients/raja.jpg"
+  },
+  {
+   "name": "phadnis",
+   "src": "/images/clients/phadnis.jpg"
+  },
+  {
+   "name": "Sidharth",
+   "src": "/images/clients/Sidharth.jpg"
+  },
+  {
+   "name": "Magarpatta",
+   "src": "/images/clients/Magarpatta.jpg"
+  },
+  {
+   "name": "Abil",
+   "src": "/images/clients/Abil.jpg"
+  },
+  {
+   "name": "Brahma",
+   "src": "/images/clients/Brahma.jpg"
+  }
+ ]
+}

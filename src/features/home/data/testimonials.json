@@ -1,0 +1,23 @@
+[
+ {
+  "name": "Julie Sweet",
+  "role": "Chair & CEO",
+  "quote": "“Most designers live in some sort of alternate reality, creating unnecessary things for each other. Then they become trends.Our clients turn to Asri’s specialised divisions for personalised service.”",
+  "photo": "/images/testimonials/theme5.jpg",
+  "face": "/images/testimonials/author4-120x120.jpg"
+ },
+ {
+  "name": "Van Hunter",
+  "role": "Leadership Group",
+  "quote": "“The best customer service I've ever had. The themes and demos are by far the best and most modern around. Not being an IT expert, I naturally had questions about the installation.”",
+  "photo": "/images/testimonials/theme23.jpg",
+  "face": "/images/testimonials/author2-120x120.jpg"
+ },
+ {
+  "name": "Carolyn Smith",
+  "role": "Senior Director",
+  "quote": "“Dedication to adopting the latest technological solutions enables us to understand the needs of entrepreneurs and corporations whose core business is – technology.”",
+  "photo": "/images/testimonials/theme1.jpg",
+  "face": "/images/testimonials/author3-120x120.jpg"
+ }
+]

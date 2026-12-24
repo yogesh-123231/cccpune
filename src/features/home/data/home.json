@@ -1,0 +1,64 @@
+{
+ "slides": [
+  {
+   "image": "/images/slider-1.jpg",
+   "label": "We are Distributors & Dealers of",
+   "title": "High Quality Construction Chemicals.",
+   "text": "We partner with leading brands to provide the latest and most innovative construction chemicals for sustainable and healthy structures."
+  },
+  {
+   "image": "/images/slider-21.jpg",
+   "label": "We are team of experts to provide",
+   "title": "Technical support & Guidance",
+   "text": "Our team of experts is committed to providing technical support and guidance to ensure our customers have access to the highest quality products and services."
+  }
+ ],
+ "counters": [
+  {
+   "value": 85,
+   "suffix": "%",
+   "label": "Success rate"
+  },
+  {
+   "value": 12,
+   "suffix": "k",
+   "label": "Completed Project"
+  },
+  {
+   "value": 14,
+   "suffix": "k",
+   "label": "Satisfied Clients"
+  },
+  {
+   "value": 62,
+   "suffix": "",
+   "label": "Team members"
+  }
+ ],
+ "reasons": [
+  [
+   "Quality Products",
+   "We partner with leading brands to provide the latest and most innovative construction chemicals and systems that meet the highest industry standards. Our products are designed to ensure the durability, strength, and longevity of your structures."
+  ],
+  [
+   "Expertise",
+   "Our team of experts has years of experience in the construction chemical industry and is committed to providing technical support and guidance to ensure our customers have access to the highest quality products and services."
+  ],
+  [
+   "Competitive Pricing",
+   "We understand the importance of staying within budget, which is why we offer competitive pricing without compromising on quality."
+  ],
+  [
+   "Timely Delivery",
+   "We understand the importance of timely delivery and strive to deliver products on time, every time. Our efficient supply chain ensures that you receive your products when you need them."
+  ],
+  [
+   "Customer Satisfaction",
+   "We are committed to building long-lasting relationships with our customers and strive to provide excellent customer service. Our team is always available to answer your questions and provide support before, during, and after your purchase."
+  ],
+  [
+   "Range of Products",
+   "We offer a wide range of construction chemicals and systems to meet the diverse needs of our customers. Whether you're looking for waterproofing chemicals, epoxy floorings, anti-corrosive coatings, admixtures (mortar/concrete), road marking paints, concrete/plaster repair products, membranes, grouts, or floor hardeners, we have the products and expertise to meet your needs. With us, you can find all the construction chemical solutions you need in one place."
+  ]
+ ]
+}

@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #072684;
+  --color-teal: #058283;
+  --color-secondary: #ff6600;
+  --color-ink: #080808;
+  --color-body: #666666;
+  --color-topbar: #323232;
+  --color-soft: #f8f8f8;
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 992px;
+  --breakpoint-xl: 1200px;
+  --breakpoint-2xl: 1400px;
+  --container-content: 1170px;
+}
+
+@theme inline {
+  --font-heading: var(--font-inter), sans-serif;
+  --font-body: var(--font-rubik), sans-serif;
+  --font-poppins: var(--ff-poppins), sans-serif;
+  --font-nunito: var(--ff-nunito), sans-serif;
+  --font-roboto: var(--ff-roboto), sans-serif;
+}
+
+@layer base {
+  body { @apply font-body text-body text-base leading-[26px]; }
+  h1, h2, h3, h4, h5, h6 { @apply font-heading font-bold text-ink; }
+}
+@keyframes marquee { to { transform: translateX(-50%); } }
+.rich p, .rich ul, .rich ol, .rich table { margin-bottom: 16px; }
+.rich ul { list-style: square; padding-left: 20px; }
+.rich ol { list-style: decimal; padding-left: 20px; }
+.rich { overflow-x: auto; }
+.rich td, .rich th { border: 1px solid #0000001a; padding: 6px 12px; }
+
+body { overflow-x: clip; }
+details[name="faq"] summary { list-style: none; display: flex; gap: 12px; align-items: center; font-size: 14px; }
+details[name="faq"] summary::before { content: "+"; display: grid; place-items: center; flex: none; width: 18px; height: 18px; border: 1px solid #072684; border-radius: 50%; color: #072684; }
+details[name="faq"][open] summary::before { content: "−"; }
+:focus-visible { outline: 2px solid #ff6600; outline-offset: 2px; }
+
+/* Motion taken from the captured theme CSS */
+:is(a, button) > .absolute.-skew-x-20 { transition: transform .25s cubic-bezier(.645,.045,.355,1); }
+:is(a, button):is(:hover, :focus-visible) > .absolute.-skew-x-20 { transform: skewX(18deg); }
+:is(a, button):is(:hover, :focus-visible) > .absolute.-skew-x-20 + .relative { display: inline-block; animation: label-out .2s forwards, label-in .2s .2s forwards; }
+@keyframes label-out { to { transform: translate3d(0,-14px,0) scale3d(1,2,1); opacity: 0; } }
+@keyframes label-in { from { transform: translate3d(0,14px,0) scale3d(1,2,1); opacity: 0; } to { transform: none; opacity: 1; } }
+
+.product-card { transition: box-shadow .3s; }
+.product-card:hover { box-shadow: 0 10px 27px rgba(54,54,54,.12); }
+.product-card h3:hover { color: #072684; }
+@media (hover: hover) {
+  .product-card .card-actions > * { opacity: 0; transform: translateX(-10px); transition: .3s cubic-bezier(.24,.74,.58,1); }
+  .product-card:is(:hover, :focus-within) .card-actions > * { opacity: 1; transform: none; }
+}
+
+@supports (animation-timeline: view()) {
+  .fade-up { animation: fade-up linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+}
+@keyframes fade-up { from { opacity: 0; transform: translate3d(0,100%,0); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* Theme "show-effect-slidedown": menus tilt down from the top edge */
+.mega-panel, .sub-panel {
+  transform: perspective(500px) rotateX(-20deg);
+  transform-origin: 50% 0;
+  transition: opacity .3s ease, transform .3s ease, visibility .3s;
+}
+.group:hover > .mega-panel, .group:focus-within > .mega-panel,
+.group:hover > .sub-panel, .group:focus-within > .sub-panel {
+  transform: perspective(500px) rotateX(0);
+}
+
+/* Footer reveal (theme pxl-footer-fixed) */
+.footer-reveal[data-fixed="true"] { position: fixed; bottom: 0; left: 0; width: 100%; z-index: -1; }
+@keyframes hero-skew { from { opacity: 0; transform: translateX(100%) skewX(-45deg); } }
+@keyframes hero-left { from { transform: translateX(-175%); } }
+@keyframes hero-up { from { opacity: 0; transform: translateY(50px); } }

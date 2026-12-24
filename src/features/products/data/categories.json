@@ -1,0 +1,437 @@
+[
+ {
+  "slug": "acrylic-polymer-bonding-agent-polymer-mortar",
+  "name": "Acrylic Polymer Bonding Agent / Polymer Mortar",
+  "products": [
+   "acrybond-strong-acrylic-waterproofer-bonding-agent",
+   "myk-tuffcrete-acrylic-based-waterproofer-bonding-agent",
+   "polyalk-ep-high-performance-acrylic-polymer-bonding-agent-mortar-modifier",
+   "shalicrete-acrylic-polymer-bonding-agent-mortar-modifier"
+  ]
+ },
+ {
+  "slug": "anti-corrosive-coatings",
+  "name": "Anti – Corrosive Coatings",
+  "products": [
+   "polyalk-fixoprime-alkaline-polymeric-anti-rust-coating"
+  ]
+ },
+ {
+  "slug": "bonding-agent-for-cement-plaster",
+  "name": "Bonding Agent For Cement Plaster",
+  "products": [
+   "hack-aid-plast-bonding-agent-for-cement-plaster"
+  ]
+ },
+ {
+  "slug": "bonding-agent-for-gypsum-plaster",
+  "name": "Bonding Agent For Gypsum Plaster",
+  "products": [
+   "hack-aid-plast-g-bonding-agent-for-gypsum-plaster-pop"
+  ]
+ },
+ {
+  "slug": "caulks-adhesives",
+  "name": "Caulks & Adhesives",
+  "products": [
+   "paintex-4"
+  ]
+ },
+ {
+  "slug": "cement-modifier",
+  "name": "Cement Modifier",
+  "products": [
+   "sunanda-polycrete-a",
+   "sunanda-polytancrete-ngt",
+   "sunanda-polyalk-wp",
+   "sunanda-sunplex",
+   "aquaarm-bond-latex",
+   "aquaarm-cem-coat",
+   "aquaarm-latex-45",
+   "aquaarm-multicrete",
+   "aquaarm-set-guard",
+   "aquaarm-tank-coat",
+   "aquaarm-tufcrete",
+   "ardex-enduar-t-a",
+   "ardex-endura-diamond-star"
+  ]
+ },
+ {
+  "slug": "crack-filler-for-plaster",
+  "name": "Crack Filler For Plaster",
+  "products": [
+   "myk-krackfill-paste-acrylic-crack-filler-paste",
+   "plastiseal-crack-sealer-thixotropic-white-paste",
+   "polyfill-ar-elastomeric-acrylic-crack-filler-paste"
+  ]
+ },
+ {
+  "slug": "crack-filler",
+  "name": "Crack filler",
+  "products": [
+   "rearm-karck-fill-grey-powder",
+   "rearm-karck-fill-white-powder",
+   "stp-plastiseal"
+  ]
+ },
+ {
+  "slug": "crystalline-waterproofing",
+  "name": "Crystalline Waterproofing",
+  "products": [
+   "crystalflex-2k-super-strong-2-component-flexible-crystalline-waterproof-coating",
+   "myk-aquafin-ic-1-comp-crystalline-waterproofing"
+  ]
+ },
+ {
+  "slug": "elastomeric-exterior-decorative-coatings",
+  "name": "Elastomeric Exterior Decorative Coatings",
+  "products": [
+   "acrycoat-strong-150-microns-uv-resistant-elastomeric-exterior-waterproof-coating",
+   "futura-5-high-elongation-uv-resistant-decorative-100-acrylic-exterior-waterproof-coating",
+   "shalicryl-215-200-microns-uv-resistant-elastomeric-decorative-100-acrylic-waterproof-coating",
+   "sunext-8-100-acrylic-elastomeric-heat-insulating-waterproof-uv-resistant-decorative-coating"
+  ]
+ },
+ {
+  "slug": "epoxy-floorings",
+  "name": "Epoxy Floorings",
+  "products": [
+   "shalitile-grout-e-epoxy-tile-grout-white",
+   "shalseal-ems-semi-rigid-epoxy-joint-filler"
+  ]
+ },
+ {
+  "slug": "expansion-tape-bond",
+  "name": "Expansion Tape Bond",
+  "products": [
+   "sealarm-tape-bond",
+   "sealarm-xpj-tape"
+  ]
+ },
+ {
+  "slug": "floor-coating-hardeners-hygiene-coating",
+  "name": "Floor Coating/ Hardeners & Hygiene Coating",
+  "products": [
+   "mastercem-400",
+   "mastercoat-pu-131-glossy"
+  ]
+ },
+ {
+  "slug": "geo-textile-membrane",
+  "name": "Geo Textile Membrane",
+  "products": [
+   "geo-textile-membrane"
+  ]
+ },
+ {
+  "slug": "grouts",
+  "name": "Grouts",
+  "products": [
+   "myk-anchor-hf-66-polyester-resin-anchor-grout-for-anchoring-of-reinforcement-bar",
+   "myk-anchor-hf-66",
+   "pur-grout-1-2-2-component-pu-injection-grout",
+   "tampur-130-125-single-two-comp-pu-injection-grout"
+  ]
+ },
+ {
+  "slug": "heat-insulating-coating",
+  "name": "Heat insulating Coating",
+  "products": []
+ },
+ {
+  "slug": "integral-waterproofing-admixture",
+  "name": "Integral Waterproofing Admixture",
+  "products": [
+   "myk-proof-wp-10-chloride-free-integral-liquid-waterproofing-admixture-for-concrete-and-mortar",
+   "polytancrete-iwl-integral-waterproofing-liquid-admixture-for-mortar-concrete"
+  ]
+ },
+ {
+  "slug": "integral-waterproofing-compound",
+  "name": "Integral Waterproofing Compound",
+  "products": [
+   "masterproof-iwp-1"
+  ]
+ },
+ {
+  "slug": "joint-tape",
+  "name": "Joint Tape",
+  "products": [
+   "sealarm-joint-tape"
+  ]
+ },
+ {
+  "slug": "membranes-expansion-joint-tapes",
+  "name": "Expansion Joint Tapes",
+  "products": [
+   "sealarm-xpj-tape"
+  ]
+ },
+ {
+  "slug": "membranes",
+  "name": "Membranes",
+  "products": [
+   "blackmaster-lm",
+   "sealarm-xpj-tape",
+   "stp-shali-hdpe-sa"
+  ]
+ },
+ {
+  "slug": "micro-concrete",
+  "name": "Micro-Concrete",
+  "products": [
+   "micro-conflow-general-purpose-micro-concrete",
+   "polycrete-a-high-strength-non-shrink-micro-concrete"
+  ]
+ },
+ {
+  "slug": "non-shrink-grout-free-flow",
+  "name": "Non Shrink Grout (Free Flow)",
+  "products": [
+   "conbextra-gp-2-non-shrink-free-flow-cementetious-grout",
+   "shaligrout-50-non-shrink-free-flow-cementetious-grout"
+  ]
+ },
+ {
+  "slug": "plugging-compound-fast-setting-cement",
+  "name": "Plugging Compound / Fast Setting Cement",
+  "products": [
+   "myk-fix-10-s-fast-setting-cement"
+  ]
+ },
+ {
+  "slug": "polysulphide-pu-sealants",
+  "name": "Polysulphide & PU Sealants",
+  "products": [
+   "cladseal-pu-single-component-pu-sealant-micro-concrete",
+   "myk-seal-flex-pu-single-component-pu-sealant",
+   "shaliseal-ps-gg-pg-two-part-polysulphide-sealant",
+   "tech-seal-rdl-940941-two-part-polysulphide-sealant"
+  ]
+ },
+ {
+  "slug": "pu-sealant-gun",
+  "name": "PU Sealant Gun",
+  "products": [
+   "pu-sealant-gun"
+  ]
+ },
+ {
+  "slug": "reapirs-rehabitation-grouts",
+  "name": "Reapirs & Rehabitation-Grouts",
+  "products": [
+   "armgrout-inject-pu1",
+   "armgrout-inject-pu2",
+   "armgrout-m50",
+   "chowgule-pur-grout-2011",
+   "mastergrout-cns-50-m",
+   "mastergrout-cpg-1",
+   "rearm-crete-mc-m",
+   "rearm-crete-rm",
+   "rearm-instaplug"
+  ]
+ },
+ {
+  "slug": "repairs-rehabitation-bond-agents",
+  "name": "Repairs & Rehabitation- Bond Agents",
+  "products": [
+   "rearm-super-bond",
+   "sunanda-polyfill-ar",
+   "aquaarm-bond-latex",
+   "aquaarm-cem-coat",
+   "aquaarm-latex-45",
+   "aquaarm-tank-coat",
+   "floarm-coat-apb",
+   "fosroc-conplast-wl",
+   "fosroc-renderoc-plug",
+   "master-repair",
+   "rearm-coat-zp"
+  ]
+ },
+ {
+  "slug": "rust-remover",
+  "name": "Rust Remover",
+  "products": [
+   "rearm-rust-convertor",
+   "rearm-rust-remover"
+  ]
+ },
+ {
+  "slug": "sbr-latex-bonding-agent-repair-chemical",
+  "name": "SBR Latex Bonding Agent / Repair Chemical",
+  "products": [
+   "myk-latex-45-sbr-based-bonding-chemical-for-concrete-repairs-polymer-mortar",
+   "shalisbr-latex-sbr-latex-based-bonding-chemical-for-concrete-repairs-polymer-mortar"
+  ]
+ },
+ {
+  "slug": "sealants",
+  "name": "Sealants",
+  "products": [
+   "techseal-rdl-910-911",
+   "techseal-rdl-940-941",
+   "techseal-rdl-941-eh"
+  ]
+ },
+ {
+  "slug": "shrinkage-reducing-admixture-for-cement-mortar",
+  "name": "Shrinkage Reducing Admixture for Cement Mortar",
+  "products": [
+   "sunplex-shrinkage-reducing-admixture-for-mortar"
+  ]
+ },
+ {
+  "slug": "special-products",
+  "name": "Special Products",
+  "products": [
+   "rust-remover"
+  ]
+ },
+ {
+  "slug": "structural-engineering-products",
+  "name": "Structural Engineering Products",
+  "products": [
+   "flex-o-patch"
+  ]
+ },
+ {
+  "slug": "super-plasticizer-for-concrete-mortar",
+  "name": "Super Plasticizer for Concrete & Mortar",
+  "products": [
+   "polytancrete-ngt-super-plasticizing-admixture"
+  ]
+ },
+ {
+  "slug": "tile-adhesive",
+  "name": "Tile Adhesive",
+  "products": []
+ },
+ {
+  "slug": "water-repellant-coating",
+  "name": "Water Repellant Coating",
+  "products": [
+   "myk-asolin-w2s-water-based-water-repellant-coating",
+   "tech-repel-wb-water-based-silicon-water-repellant"
+  ]
+ },
+ {
+  "slug": "waterproofing-app-membrane",
+  "name": "Waterproofing - APP Membrane",
+  "products": [
+   "super-thermolay-app-modified-waterproofing-membrane"
+  ]
+ },
+ {
+  "slug": "waterproofing-chemicals-acrylic-polymer",
+  "name": "Acrylic Polymer",
+  "products": [
+   "acrybond-super-strong-acrylic-waterproofing-liquid",
+   "myk-aquafin-tg-2-comp-flexible-waterproof-coating",
+   "myk-tuffcrete-acrylic-emulsion-waterproof-coating",
+   "myk-tuffcrete-acrylic-emulsion-waterproof-coating-2",
+   "polyalk-wp-acrylic-polymer-water-proof-coating"
+  ]
+ },
+ {
+  "slug": "waterproofing-chemicals-bitumen-based-elastomeric-coating",
+  "name": "Bitumen Based Elastomeric Coating",
+  "products": [
+   "bitudura-2k-super-strong-2-comp-modified-bitumen-based-waterproof-coating",
+   "tar-o-thane-2-comp-high-elongation-pu-tar-based-waterproof-coating",
+   "tarfelt-lm-1-comp-water-based-bituminous-liquid-membrane-waterproof-coating"
+  ]
+ },
+ {
+  "slug": "waterproofing-chemicals-elastomeric-acrylic-polymer",
+  "name": "Elastomeric Acrylic Polymer",
+  "products": [
+   "acryflex-2k-strong-acrylic-elastomeric-waterproof-coating-2",
+   "acryflex-2k-strong-acrylic-elastomeric-waterproof-coating",
+   "myk-aquafin-2c-2-comp-flexible-crack-bridging-waterproof-coating-2",
+   "myk-aquafin-2c-2-comp-flexible-crack-bridging-waterproof-coating",
+   "shalicem-ewp-2-comp-elastomeric-waterproof-coating-2",
+   "shalicem-ewp-2-comp-elastomeric-waterproof-coating"
+  ]
+ },
+ {
+  "slug": "waterproofing-chemicals-elastomeric-flexible-coating",
+  "name": "Elastomeric Flexible Coating",
+  "products": [
+   "myk-saniflex-synthetic-rubber-based-elastomeric-waterproof-coating",
+   "myk-supercoat-1-comp-elastomeric-acrylic-uv-resistant-waterproof-coating",
+   "splash-single-component-transparent-uv-resistant-water-based-waterproof-coating",
+   "sunkote-1-comp-elastomeric-acrylic-uv-resistant-waterproof-coating"
+  ]
+ },
+ {
+  "slug": "waterproofing-chemicals-non-water-prrofing",
+  "name": "Non Water Prrofing",
+  "products": [
+   "waterproofing-chemicals"
+  ]
+ },
+ {
+  "slug": "waterproofing-chemicals",
+  "name": "Waterproofing Chemicals",
+  "products": [
+   "shalicem-ewp-2-comp-elastomeric-waterproof-coating",
+   "shaliurethane-btd-1-comp-high-elongation-pu-based-waterproof-coating-white-black",
+   "splash-single-component-transparent-uv-resistant-water-based-waterproof-coating",
+   "sunkote-1-comp-elastomeric-acrylic-uv-resistant-waterproof-coating",
+   "tar-o-thane-2-comp-high-elongation-pu-tar-based-waterproof-coating",
+   "tarfelt-lm-1-comp-water-based-bituminous-liquid-membrane-waterproof-coating",
+   "techcoat-2-component-high-elongation-pu-based-waterproof-coating-white",
+   "waterproofing-chemicals",
+   "acrybond-super-strong-acrylic-waterproofing-liquid",
+   "acryflex-2k-strong-acrylic-elastomeric-waterproof-coating-2",
+   "acryflex-2k-strong-acrylic-elastomeric-waterproof-coating",
+   "bitudura-2k-super-strong-2-comp-modified-bitumen-based-waterproof-coating",
+   "flexiroof-pu-1-comp-modified-polyurethane-high-elongation-waterproof-membrane",
+   "myk-aquafin-2c-2-comp-flexible-crack-bridging-waterproof-coating-2",
+   "myk-aquafin-2c-2-comp-flexible-crack-bridging-waterproof-coating",
+   "myk-aquafin-tg-2-comp-flexible-waterproof-coating",
+   "myk-coat-wpu-1k-1-comp-high-elongation-pu-based-waterproof-coating",
+   "myk-saniflex-synthetic-rubber-based-elastomeric-waterproof-coating",
+   "myk-supercoat-1-comp-elastomeric-acrylic-uv-resistant-waterproof-coating",
+   "myk-tuffcrete-acrylic-emulsion-waterproof-coating"
+  ]
+ },
+ {
+  "slug": "waterproofing-chemicals-polyurethane-based-coating",
+  "name": "Polyurethane Based Coating",
+  "products": [
+   "flexiroof-pu-1-comp-modified-polyurethane-high-elongation-waterproof-membrane",
+   "myk-coat-wpu-1k-1-comp-high-elongation-pu-based-waterproof-coating",
+   "shaliurethane-btd-1-comp-high-elongation-pu-based-waterproof-coating-white-black",
+   "techcoat-2-component-high-elongation-pu-based-waterproof-coating-white"
+  ]
+ },
+ {
+  "slug": "waterproofing-coatings",
+  "name": "Waterproofing Coatings",
+  "products": [
+   "aquaarm-2c",
+   "aquaarm-bond-latex",
+   "aquaarm-cem-coat",
+   "aquaarm-dampcoat",
+   "aquaarm-duct-tape",
+   "aquaarm-flexicoat",
+   "aquaarm-ic",
+   "aquaarm-kool-roof",
+   "aquaarm-kool-roof-primer"
+  ]
+ },
+ {
+  "slug": "waterproofing",
+  "name": "Waterproofing",
+  "products": [
+   "acrybond-super-strong-acrylic-waterproofing-liquid",
+   "myk-aquafin-2c-2-comp-flexible-crack-bridging-waterproof-coating",
+   "myk-aquafin-tg-2-comp-flexible-waterproof-coating",
+   "myk-tuffcrete-acrylic-emulsion-waterproof-coating",
+   "myk-tuffcrete-acrylic-emulsion-waterproof-coating-2",
+   "polyalk-wp-acrylic-polymer-water-proof-coating",
+   "shalicem-ewp-2-comp-elastomeric-waterproof-coating"
+  ]
+ }
+]

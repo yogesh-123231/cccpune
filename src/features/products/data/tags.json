@@ -1,0 +1,77 @@
+[
+ {
+  "slug": "waterproofing-basement",
+  "name": "Waterproofing Basement",
+  "products": [
+   "color-membrane",
+   "futura-sealer-coat",
+   "techcryst-super"
+  ]
+ },
+ {
+  "slug": "waterproofing-dry-balcony",
+  "name": "Waterproofing Dry Balcony",
+  "products": [
+   "color-membrane",
+   "futura-sealer-coat",
+   "tech-o-thane-pu"
+  ]
+ },
+ {
+  "slug": "waterproofing-external-walls",
+  "name": "Waterproofing External Walls",
+  "products": [
+   "futura-sealer-coat",
+   "futura-5-plus",
+   "splash",
+   "tar-o-thane-2",
+   "techcryst-super",
+   "techoxy-3"
+  ]
+ },
+ {
+  "slug": "waterproofing-retaining-wall",
+  "name": "Waterproofing Retaining Wall",
+  "products": [
+   "color-membrane",
+   "futura-sealer-coat",
+   "futura-5-plus",
+   "tar-o-thane-2",
+   "techcryst-super"
+  ]
+ },
+ {
+  "slug": "waterproofing-roofs",
+  "name": "Waterproofing Roofs",
+  "products": [
+   "color-membrane",
+   "futura-sealer-coat",
+   "futura-5-plus",
+   "splash",
+   "tar-o-thane-2",
+   "tech-o-thane-pu",
+   "techforce-2k-strong",
+   "techoxy-3"
+  ]
+ },
+ {
+  "slug": "waterproofing-tanks",
+  "name": "Waterproofing Tanks",
+  "products": [
+   "futura-sealer-coat",
+   "tar-o-thane-2",
+   "tech-o-thane-pu",
+   "techcryst-super",
+   "techforce-2k-strong",
+   "techoxy-3"
+  ]
+ },
+ {
+  "slug": "waterproofing-toilets",
+  "name": "Waterproofing Toilets",
+  "products": [
+   "tar-o-thane-2",
+   "techforce-2k-strong"
+  ]
+ }
+]
